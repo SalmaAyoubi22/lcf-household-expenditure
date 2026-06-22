@@ -8,6 +8,12 @@ Statistical research investigating the relationship between household characteri
 
 ---
 
+## About This Project
+
+This analysis was completed during my data analyst apprenticeship at **Mayerfeld Consulting**. As part of the project, I was responsible for the core analytical work — including data preparation and variable transformation, fitting a multiple linear regression model with categorical predictors, validating modelling assumptions (Breusch-Pagan test for heteroscedasticity, VIF for multicollinearity), and running a survey-weighted robustness check. The analysis draws on the UK Living Costs and Food Survey (LCF) 2013, a nationally representative dataset of 5,144 households collected by the Office for National Statistics.
+
+---
+
 ## Research Question
 
 **Is there a relationship between occupational class, tenure type, number of adults, number of children, and household expenditure?**
@@ -30,16 +36,19 @@ The Living Costs and Food Survey (LCF) is conducted by the Office for National S
 ## Analysis
 
 - Identified and categorised variables by type (nominal, ordinal, continuous)
-- Performed necessary data transformations
-- Defined null and alternative hypotheses
-- Selected and applied appropriate statistical tests
+- Performed data transformations and mapped categorical codes to labels
+- Fitted a multiple linear regression model with categorical predictors
+- Validated modelling assumptions: Breusch-Pagan test, VIF for multicollinearity
+- Ran a survey-weighted robustness check
 - Interpreted results in the context of UK household economics
 
 ---
 
 ## Tools & Skills
-- Statistical analysis and hypothesis testing
-- Data transformation and variable classification
+- Python (pandas, numpy, matplotlib, seaborn, scipy, statsmodels)
+- Multiple linear regression
+- Statistical assumption testing
+- Survey-weighted analysis
 - Research writing and result interpretation
 
 ---
