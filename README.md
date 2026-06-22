@@ -10,7 +10,7 @@ Statistical research investigating the relationship between household characteri
 
 ## About This Project
 
-This analysis was completed during my data analyst apprenticeship at **Mayerfeld Consulting**. As part of the project, I was responsible for the core analytical work — including data preparation and variable transformation, fitting a multiple linear regression model with categorical predictors, validating modelling assumptions (Breusch-Pagan test for heteroscedasticity, VIF for multicollinearity), and running a survey-weighted robustness check. The analysis draws on the UK Living Costs and Food Survey (LCF) 2013, a nationally representative dataset of 5,144 households collected by the Office for National Statistics.
+This analysis was completed during my data analyst apprenticeship at **Mayerfeld Consulting**. As part of the project, I was responsible for the core analytical work, including data preparation and variable transformation, fitting a multiple linear regression model with categorical predictors, validating modelling assumptions (Breusch-Pagan test for heteroscedasticity, VIF for multicollinearity), and running a survey-weighted robustness check. The analysis draws on the UK Living Costs and Food Survey (LCF) 2013, a nationally representative dataset of 5,144 households collected by the Office for National Statistics.
 
 ---
 
